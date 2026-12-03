@@ -6,7 +6,7 @@ Pedped 是一個 Android App，可以把步數寫入 [Health Connect](https://de
 
 **[下載 Pedped（最新版 APK）](https://github.com/maxst0721-lab/Pedped/releases/latest/download/Pedped.apk)**
 
-目前版本：v1.0 ｜ 需要 Android 9 以上 ｜ [所有版本](https://github.com/maxst0721-lab/Pedped/releases)
+目前版本：v1.1 ｜ 需要 Android 9 以上 ｜ [所有版本](https://github.com/maxst0721-lab/Pedped/releases)
 
 > 安裝過 v1.0 之前的測試版？請先看「[從測試版升級](#從測試版升級)」。使用前也請看「[注意事項](#注意事項)」。
 
